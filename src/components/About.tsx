@@ -6,9 +6,9 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          Hi, I’m Phan Xuân Phát — a second-year 
+          Information Technology student and aspiring Software Engineer. I enjoy building responsive web applications, 
+          interactive user interfaces,and well-structured backend systems using HTML, CSS, JavaScript, PHP, Python, and Java.
         </p>
       </div>
     </div>

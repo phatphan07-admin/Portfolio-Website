@@ -5,8 +5,8 @@ const Career = () => {
     <div className="career-section section-container">
       <div className="career-container">
         <h2>
-          My career <span>&</span>
-          <br /> experience
+         My journey <span>&</span>
+          <br /> Education
         </h2>
         <div className="career-info">
           <div className="career-timeline">
@@ -15,43 +15,40 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>IT Student & Programming Foundations</h4>
+                <h5>Passerelles Numériques Vietnam (PNV)</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2025</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Built a strong foundation in programming logic, object-oriented programming (Python, Java), and core web fundamentals (HTML5, CSS3) 
+              while developing problem-solving and teamwork skills.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Frontend & Interactive Web Developer</h4>
+                <h5>Passerelles Numériques Vietnam (PNV)</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2026</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Developed and deployed interactive web applications—including real-time webcam mini-apps using p5.js and MediaPipe Hands,
+              plus responsive multi-page interfaces hosted on Vercel.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Software Engineer</h4>
+                <h5>Passerelles Numériques Vietnam (PNV)</h5>
               </div>
               <h3>NOW</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Collaborating in Git/GitHub workflows to build full-stack web platforms (JavaScript, PHP, SQL, REST APIs)
+              and architecting software systems using UML, DFD, and Figma wireframes.
             </p>
           </div>
         </div>

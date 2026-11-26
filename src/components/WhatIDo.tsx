@@ -90,8 +90,8 @@ const WhatIDo = () => {
               <h3>DEVELOP</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                Building responsive web applications, interactive user interfaces, 
+                and reliable backend logic — turning ideas into clean, scalable software products.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
@@ -131,8 +131,8 @@ const WhatIDo = () => {
               <h3>DESIGN</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                Crafting intuitive UI/UX wireframes and structuring clear system architectures—from 
+                user flows and UML diagrams to database schemas.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
